@@ -1,8 +1,8 @@
-# MATLAB code for "Mathematical modeling of combination therapy for non-small cell lung cancer by integrating metabolic heterogeneity and immune checkpoint dynamics"
+# MATLAB code for "Mathematical modeling of combination therapy for non-small cell lung cancer integrating metabolic heterogeneity and immune checkpoint dynamics"
 
-This repository contains the MATLAB implementation of the multiscale tumor–immune–metabolism model, the parameter fitting, the virtual-mouse cohort, and the intervention scans described in the manuscript by L. Du, C. Li, J. Qin and J. Lei (Tiangong University). It is the companion code for the paper; all figures in the manuscript were produced from the data shipped here.
+This repository contains the MATLAB implementation of the multiscale tumor–immune–metabolism model, the parameter fitting, the virtual-mouse cohort, and the intervention scans described in the manuscript by L. Du, C. Li, J. Qin, and J. Lei (Tiangong University). It is the companion code for the paper; all figures in the manuscript were produced from the data shipped here.
 
-The model couples two tumor phenotypes (oxidative `O`, glycolytic `Q`) with dendritic cells, CD4⁺/CD8⁺ T-cell subsets, five quasi-steady-state cytokines, glucose/lactate dynamics, the PD-1/PD-L1 checkpoint, and pulsed oxamate / pembrolizumab exposure. Nine state variables are integrated:
+The model couples two tumor phenotypes (oxidative `O`, glycolytic `Q`) with dendritic cells, CD4⁺/CD8⁺ T-cell subsets, five quasi-steady-state cytokines, glucose/lactate dynamics, the PD-1/PD-L1 checkpoint, and pulsed oxamate/pembrolizumab exposure. Nine state variables are integrated:
 
 ```
 [O, Q, C, D, T_h, T_r, T_c, G, E]
@@ -126,7 +126,7 @@ The parameter names, base values and units are documented in the model-parameter
 
 If you use this code, please cite the accompanying manuscript:
 
-> Du L, Li C, Qin J, Lei J. *Mathematical modeling of combination therapy for non-small cell lung cancer by integrating metabolic heterogeneity and immune checkpoint dynamics.* (Tiangong University).
+> Du L, Li C, Qin J, Lei J. *Mathematical modeling of combination therapy for non-small cell lung cancer integrating metabolic heterogeneity and immune checkpoint dynamics.* (Tiangong University).
 
 The experimental tumor-volume data used for fitting are taken from the published mouse study cited in the manuscript; please cite that original work as well.
 
